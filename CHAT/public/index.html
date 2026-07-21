@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat de grup</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="login-panel" id="loginPanel">
+      <h1>Chat de grup</h1>
+      <p>Alege un utilizator. Dacă intri ca David, Matei sau Andrei Fr., folosește codul ADMIN123.</p>
+      <div class="user-buttons" id="userButtons"></div>
+      <label class="admin-code-row hidden" id="adminCodeRow">
+        Cod Admin
+        <input id="adminCode" type="text" placeholder="ADMIN123" />
+      </label>
+      <button id="joinBtn">Conectează-te</button>
+      <div id="joinError" class="error"></div>
+      <div id="connectionStatus" class="status"></div>
+    </div>
+
+    <div class="chat-panel hidden" id="chatPanel">
+      <header>
+        <div>
+          <h2>Chat de grup</h2>
+          <p id="userLabel"></p>
+        </div>
+      </header>
+
+      <section class="chat-window" id="chatWindow"></section>
+
+      <div class="input-row">
+        <input id="messageInput" type="text" placeholder="Tastează mesajul..." autocomplete="off" />
+        <button id="sendBtn">Trimite</button>
+      </div>
+      <div id="messageError" class="error"></div>
+
+      <div class="admin-panel hidden" id="adminPanel">
+        <h3>Panou admin</h3>
+        <p>Blochează/deblochează un utilizator din a scrie.</p>
+        <div class="admin-controls">
+          <select id="targetSelect"></select>
+          <button id="blockBtn">Blochează</button>
+          <button id="unblockBtn">Deblochează</button>
+        </div>
+        <div id="adminInfo"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

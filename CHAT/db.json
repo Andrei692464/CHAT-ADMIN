@@ -1,0 +1,25 @@
+{
+  "users": [
+    "Andrei",
+    "Andrei Fr.",
+    "Tudor",
+    "Matei",
+    "David",
+    "Maria"
+  ],
+  "admins": [
+    "David",
+    "Andrei Fr.",
+    "Matei"
+  ],
+  "adminCode": "ADMIN123",
+  "blocked": {
+    "Andrei": false,
+    "Andrei Fr.": false,
+    "Tudor": false,
+    "Matei": false,
+    "David": false,
+    "Maria": false
+  },
+  "messages": []
+}
